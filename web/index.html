@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CampusConnect – Placement & Job Portal</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">CampusConnect</a>
+      <div style="display:flex; gap:10px; align-items:center;">
+        <button class="btn" type="button" onclick="toggleTheme()">Theme</button>
+        <a class="btn" href="login.jsp">Login</a>
+        <a class="btn btn-primary" href="register.jsp">Get Started</a>
+      </div>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="container">
+      <span class="badge">B.Tech Campus Placement & Internship Portal</span>
+      <h1 style="font-size:2.5rem; margin:14px 0;">Launch Your Career With Verified Campus Recruiters</h1>
+      <p style="color:var(--muted); max-width:680px; margin-bottom:24px;">
+        Connect students, approved companies, and placement administrators on a secure Java Servlet, JSP & MySQL platform.
+      </p>
+      <div style="display:flex; gap:12px; flex-wrap:wrap;">
+        <a class="btn btn-primary" href="register.jsp?role=STUDENT">Register as Student</a>
+        <a class="btn" href="register.jsp?role=RECRUITER">Hire Campus Talent</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="container" style="padding:36px 0;">
+    <h2 style="margin-bottom:18px;">How CampusConnect Works</h2>
+    <div class="grid grid-3">
+      <div class="card">
+        <h3>1. Profile & Resume</h3>
+        <p style="color:var(--muted);">Create your academic profile, add skills & projects, and upload your resume.</p>
+      </div>
+      <div class="card">
+        <h3>2. Smart Job Matching</h3>
+        <p style="color:var(--muted);">Search full-time roles and internships by location, skills, and compensation.</p>
+      </div>
+      <div class="card">
+        <h3>3. Track & Get Hired</h3>
+        <p style="color:var(--muted);">Monitor application stages from Applied to Shortlisted, Interview, and Selected.</p>
+      </div>
+    </div>
+  </section>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
